@@ -10,7 +10,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { MASTRA_BASE_URL } from "@/constants";
 import { Input } from "@/components/ui/input";
-import type { Forecast } from "@/mastra/shared";
+import type { Forecast } from "@ui-dojo/shared-types";
 import { useChat } from "@ai-sdk/react";
 import { DefaultChatTransport, type ToolUIPart } from "ai";
 import { Fragment, useState } from "react";

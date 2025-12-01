@@ -4,7 +4,7 @@ import {
   AssistantChatTransport,
 } from "@assistant-ui/react-ai-sdk";
 import { Thread } from "@/components/assistant-ui/thread";
-import { changeBgColor } from "@/mastra/tools/color-change-tool";
+import { changeBgColor } from "@ui-dojo/shared-types";
 import { MASTRA_BASE_URL } from "@/constants";
 
 const suggestions = [

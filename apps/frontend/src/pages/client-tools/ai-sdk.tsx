@@ -39,7 +39,7 @@ import {
 import { Loader } from "@/components/ai-elements/loader";
 import { DefaultChatTransport } from "ai";
 import { Suggestion, Suggestions } from "@/components/ai-elements/suggestion";
-import { changeBgColor } from "@/mastra/tools/color-change-tool";
+import { changeBgColor } from "@ui-dojo/shared-types";
 
 const suggestions = [
   "Change the background color to a dark blue",

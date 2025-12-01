@@ -26,7 +26,7 @@ import {
   Cloud,
   type LucideIcon,
 } from "lucide-react";
-import type { WeatherIconName } from "@/mastra/shared";
+import type { WeatherIconName } from "@ui-dojo/shared-types";
 import { Loader } from "@/components/ai-elements/loader";
 
 type WeatherProps = {
